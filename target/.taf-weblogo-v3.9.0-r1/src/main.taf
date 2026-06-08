@@ -1,0 +1,2 @@
+<taf-app:container:ghcr.io/taffish/weblogo:3.9.0-r1$@[docker/podman: --init]>
+weblogo ::*ARGV*::
