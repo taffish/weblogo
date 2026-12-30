@@ -8,6 +8,10 @@ WebLogo turns sequence alignments and motif matrices into sequence logos.
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Web Interface](#web-interface) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
+## What's Included
+
+**WebLogo 3.9.0** provides `weblogo` for command-line plots and an optional web server. Select `transformseq` after the launcher for alignment transformations. Use `-f` with that helper because its standard-input handling is unreliable. The image uses **Python 3.11.15** and includes `gs` and `pdf2svg` for output conversion.
+
 ## Installation
 
 New to TAFFISH? [Install TAFFISH](https://github.com/taffish/taffish-docs/blob/main/en/quick-start.en.md#install-taffish) and prepare a supported container backend first.
