@@ -2,9 +2,14 @@
 
 WebLogo turns sequence alignments and motif matrices into sequence logos.
 
-> If you use TAFFISH in your research, please [cite the TAFFISH paper](https://doi.org/10.1093/bioinformatics/btag825).
+WebLogo is developed by the [WebLogo project](https://github.com/gecrooks/weblogo). [TAFFISH](https://taffish.com) maintains this package and its container images.
 
-**TAFFISH Tool** · `weblogo` · `3.9.0-r1` · [Upstream](https://github.com/gecrooks/weblogo) · [TAFFISH Hub](https://taffish.github.io/en/apps/weblogo/3.9.0-r1/)
+> If you find TAFFISH useful in your research, please [cite our paper](https://doi.org/10.1093/bioinformatics/btag825).
+
+**TAFFISH Tool** · `weblogo` · `3.9.0-r1`
+
+📖 **Documentation** — Find installation instructions and package help on [TAFFISH Hub](https://taffish.github.io/en/apps/weblogo/3.9.0-r1/).\
+📦 **Container images** — Available on [Docker Hub](https://hub.docker.com/r/taffish/weblogo) and [GHCR](https://github.com/taffish/weblogo/pkgs/container/weblogo).
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Web Interface](#web-interface) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
