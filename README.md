@@ -8,7 +8,7 @@ WebLogo is developed by the [WebLogo project](https://github.com/gecrooks/weblog
 
 **TAFFISH Tool** · `weblogo` · `3.9.0-r1`
 
-📖 **Documentation** — Find installation instructions and package help on [TAFFISH Hub](https://taffish.github.io/en/apps/weblogo/3.9.0-r1/).\
+📖 **Usage guide** — See how to install and use this version on [TAFFISH Hub](https://taffish.github.io/en/apps/weblogo/3.9.0-r1/).\
 📦 **Container images** — Available on [Docker Hub](https://hub.docker.com/r/taffish/weblogo) and [GHCR](https://github.com/taffish/weblogo/pkgs/container/weblogo).
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Web Interface](#web-interface) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
